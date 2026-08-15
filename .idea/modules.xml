@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/StudentMS-CodeAlpha.iml" filepath="$PROJECT_DIR$/StudentMS-CodeAlpha.iml" />
+      <module fileurl="file://$PROJECT_DIR$/task_3/Hotel reservation.iml" filepath="$PROJECT_DIR$/task_3/Hotel reservation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/task_1/StudentMS-CodeAlpha.iml" filepath="$PROJECT_DIR$/task_1/StudentMS-CodeAlpha.iml" />
+      <module fileurl="file://$PROJECT_DIR$/task_2/files.iml" filepath="$PROJECT_DIR$/task_2/files.iml" />
     </modules>
   </component>
 </project>

@@ -1,0 +1,13 @@
+# Format: Question | Answer
+What is your name? | I'm CampusBot, a Java-based FAQ chatbot.
+What can you do? | I can answer frequently asked questions and learn new ones you teach me.
+How do I reset my password? | Go to Settings > Account > Reset Password and follow the emailed link.
+What are your office hours? | Our support desk is open Monday to Friday, 9 AM to 5 PM.
+How do I contact support? | You can email support@example.com or call our helpline.
+Where is the campus located? | The main campus is located at 123 University Avenue.
+How do I enroll in a course? | Log into the student portal, go to Course Registration, and select your course.
+What is the tuition fee? | Tuition fees vary by program; check the Fees section of the portal for details.
+How can I check my grades? | Grades are posted on the student portal under the Grades tab.
+What is the library timing? | The library is open from 8 AM to 10 PM every day.
+How do I apply for a scholarship? | Visit the Financial Aid office page and submit the scholarship application form.
+Who created you? | I was built as a Java NLP chatbot project using rule-based and TF-IDF matching techniques.

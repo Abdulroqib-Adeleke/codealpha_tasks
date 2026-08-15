@@ -1,0 +1,2 @@
+reservationId,guestName,guestEmail,guestPhone,roomNumber,checkIn,checkOut,totalAmount,status,paymentStatus,transactionId
+R0001,sadde,sadde@example.com,7435628253,304,2026-09-29,2026-10-03,879.96,CONFIRMED,PAID,TXN-1786778599872-651
